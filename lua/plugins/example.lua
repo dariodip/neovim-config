@@ -11,7 +11,9 @@ if true then return {} end
 return {
   -- add gruvbox
   { "ellisonleao/gruvbox.nvim" },
-
+  {
+    "mpas/marp-nvim",
+  },
   -- Configure LazyVim to load gruvbox
   {
     "LazyVim/LazyVim",
