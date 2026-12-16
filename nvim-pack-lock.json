@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "smear-cursor.nvim": {
+      "rev": "ddd99b36308bcbe67c507e388423d779107f2bd5",
+      "src": "https://github.com/sphamba/smear-cursor.nvim"
+    }
+  }
+}
