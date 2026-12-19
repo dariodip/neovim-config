@@ -118,14 +118,15 @@ local function get_buffer(path)
 end
 
 function M.open()
-  local path = get_todo_path()
-  local buf = get_buffer(path)
-
   if todo_win and vim.api.nvim_win_is_valid(todo_win) then
-    vim.api.nvim_win_set_buf(todo_win, buf)
-    vim.api.nvim_set_current_win(todo_win)
+    save(vim.api.nvim_win_get_buf(todo_win))
+    vim.api.nvim_win_close(todo_win, true)
+    todo_win = nil
     return
   end
+
+  local path = get_todo_path()
+  local buf = get_buffer(path)
 
   vim.cmd("botright 12split")
 
